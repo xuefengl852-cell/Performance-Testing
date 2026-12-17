@@ -1,0 +1,43 @@
+# macOS & IDE
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.idea/
+.vscode/
+
+# Python & environment
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+
+# Local bundled binaries & dependencies
+.loona-dependencies/
+loona-video-player
+
+# iOS build bundles, symbols, traces & signing files
+*.app/
+*.dSYM/
+*.ipa
+*.xcarchive/
+*.xcresult/
+*.trace/
+*.trace
+*.p12
+*.pfx
+*.cer
+*.key
+*.pem
+*.p8
+*.mobileprovision
+
+# Performance measurement outputs, logs & video assets
+perf_measurements/
+measurements/
+*.log
+*.mp4
+*.mov
+*.MOV
+*.m4v
